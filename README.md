@@ -166,7 +166,7 @@ This model is a **screening aid**, not a judge. It produces a list of students w
 
 ### Step 1: get the code
 ```bash
-git clone https://github.com/<your-username>/student-failure-early-warning.git
+git clone https://github.com/AzzamAlmalk1/student-failure-early-warning.git
 cd student-failure-early-warning
 ```
 
